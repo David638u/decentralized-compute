@@ -1,0 +1,9 @@
+# CPU-only torch for local testing. Install with:
+#   pip install -r requirements.txt --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple
+# (plain `pip install -r requirements.txt` would fetch the much larger CUDA wheel.)
+fastapi
+uvicorn[standard]
+torch
+pydantic
+httpx
+pytest
